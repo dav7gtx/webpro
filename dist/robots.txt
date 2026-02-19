@@ -1,0 +1,6 @@
+ # Дозволяємо всім роботам переглядати сайт
+User-agent: *
+Allow: /
+
+# Вказуємо місце sitemap
+Sitemap: https://webforgepro.com/sitemap.xml
